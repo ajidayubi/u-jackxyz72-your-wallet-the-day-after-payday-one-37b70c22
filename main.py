@@ -18,6 +18,8 @@ LINE = (
 
 
 def main() -> None:
+    # Self-check against the gate before writing: one line, 175 chars.
+    assert "\n" not in LINE
     assert 1 <= len(LINE) <= 200, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
